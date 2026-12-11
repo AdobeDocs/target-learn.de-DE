@@ -1,7 +1,7 @@
 ---
 title: Einrichten von A4T-Berichten in [!DNL Analysis Workspace] für [!DNL Auto-Target] Aktivitäten
 description: Wie konfiguriere ich A4T-Berichte in [!DNL Analysis Workspace], damit beim Ausführen von [!UICONTROL Aktivitäten für automatisches Targeting] die erwarteten Ergebnisse erzielt werden?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=de#premium newtab=true" tooltip="Hier finden Sie Informationen zum Lieferumfang von Target Premium."
 role: User
 level: Intermediate
 topic: Personalization, Integrations
@@ -61,7 +61,7 @@ Obwohl in [!DNL Adobe Analytics] [!DNL Analysis Workspace] umfangreiche Analysef
 Dieses Tutorial führt Sie durch die empfohlenen Änderungen zur Analyse von [!UICONTROL Aktivitäten mit automatischem Targeting] in [!DNL Analysis Workspace], die auf den folgenden Schlüsselkonzepten basieren:
 
 * Mit der Dimension **[!UICONTROL Kontrolle vs. Zielgruppe]** kann zwischen [!UICONTROL Kontrollerlebnissen] und Erlebnissen unterschieden werden, die vom ML-Algorithmus der [!UICONTROL automatischen Targeting]-Ensemble bereitgestellt werden.
-* Besuche sollten bei der Anzeige von Leistungsaufschlüsselungen auf Erlebnisebene als Normalisierungsmetrik verwendet werden. Darüber hinaus kann die standardmäßige Zählmethodik von [Adobe Analytics Besuche einschließen, bei denen der/die Benutzende keinen Aktivitätsinhalt sieht](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t-faq/a4t-faq-viewing-reports.html#metrics){target=_blank}. Dieses Standardverhalten kann jedoch mithilfe eines Segments mit geeignetem Umfang geändert werden (Details unten).
+* Besuche sollten bei der Anzeige von Leistungsaufschlüsselungen auf Erlebnisebene als Normalisierungsmetrik verwendet werden. Darüber hinaus kann die standardmäßige Zählmethodik von [Adobe Analytics Besuche einschließen, bei denen der/die Benutzende keinen Aktivitätsinhalt sieht](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t-faq/a4t-faq-viewing-reports.html?lang=de#metrics){target=_blank}. Dieses Standardverhalten kann jedoch mithilfe eines Segments mit geeignetem Umfang geändert werden (Details unten).
 * Die Attribution auf Besuchs-Lookback-Ebene, die im vorgeschriebenen Attributionsmodell auch als „Besuchs-Lookback-Fenster“ bezeichnet wird, wird von den [!DNL Adobe Target] ML-Modellen während ihrer Trainingsphasen verwendet. Für die Aufschlüsselung der Zielmetrik sollte dasselbe (nicht standardmäßige) Attributionsmodell verwendet werden.
 
 ## Erstellen des Bedienfelds „A4T“ für [!UICONTROL Automatisches Targeting]&quot; in [!DNL Analysis Workspace]
@@ -180,7 +180,7 @@ Daher kann der Unterschied zwischen der von den [!DNL Target] Modellen (während
 >
 >Wenn die ML-Modelle für eine Metrik optimieren, die anders zugeordnet ist als die Metriken, die Sie in einem Bericht anzeigen, funktionieren die Modelle möglicherweise nicht wie erwartet. Um dies zu vermeiden, stellen Sie sicher, dass die Zielmetriken in Ihrem Bericht dieselbe Metrikdefinition und Attribution verwenden, die von den [!DNL Target] ML-Modellen verwendet wird.
 
-Die genaue Metrikdefinition und die Attributionseinstellungen hängen von dem [Optimierungskriterium](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t-at-aa.html#supported){target=_blank} ab, das Sie bei der Erstellung der Aktivität angegeben haben.
+Die genaue Metrikdefinition und die Attributionseinstellungen hängen von dem [Optimierungskriterium](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t-at-aa.html?lang=de#supported){target=_blank} ab, das Sie bei der Erstellung der Aktivität angegeben haben.
 
 ### Zieldefinierte Konversionen oder [!DNL Analytics] Metriken mit *Kennzahlwert pro Besuch maximieren*
 
@@ -258,7 +258,7 @@ Erstellen Sie dazu eine [!UICONTROL berechnete Metrik] mithilfe der folgenden Sc
 
 >[!TIP]
 >
-> Sie können diese Metrik auch mithilfe der [Funktion für schnelle berechnete Metriken](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/components/calculated-metrics/quick-calculated-metrics-in-analysis-workspace.html) erstellen.
+> Sie können diese Metrik auch mithilfe der [Funktion für schnelle berechnete Metriken](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/components/calculated-metrics/quick-calculated-metrics-in-analysis-workspace.html?lang=de) erstellen.
 
 Die vollständige Definition der berechneten Metrik wird hier angezeigt.
 
