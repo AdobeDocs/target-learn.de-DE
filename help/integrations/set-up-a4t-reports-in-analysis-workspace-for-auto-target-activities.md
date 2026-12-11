@@ -56,7 +56,7 @@ ht-degree: 1%
 
 Die [!UICONTROL Analytics for Target] (A4T)-Integration für [!DNL Auto-Target]-Aktivitäten verwendet die Algorithmen des maschinellen Lernens (ML) der [!DNL Adobe Target]-Gruppe, um das beste Erlebnis für jeden Besucher basierend auf seinem Profil, Verhalten und Kontext auszuwählen, wobei gleichzeitig eine [!DNL Adobe Analytics]-Zielmetrik verwendet wird.
 
-Obwohl in [!DNL Adobe Analytics] [!DNL Analysis Workspace] umfangreiche Analysefunktionen verfügbar sind, sind aufgrund von Unterschieden zwischen Experimentieraktivitäten (manueller [!UICONTROL A/B-Test] und [!UICONTROL Automatische Zuordnung]) und Personalisierungsaktivitäten (automatisches Targeting]]) einige Änderungen am standardmäßigen Bedienfeld **[!UICONTROL Analytics for Target]** erforderlich, um [!DNL Auto-Target] Aktivitäten korrekt zu interpretieren.[!UICONTROL [!UICONTROL 
+Obwohl in [!DNL Adobe Analytics] [!DNL Analysis Workspace] umfangreiche Analysefunktionen verfügbar sind, sind aufgrund von Unterschieden zwischen Experimentieraktivitäten (manueller [!UICONTROL A/B-Test] und [!UICONTROL Automatische Zuordnung]) und Personalisierungsaktivitäten (automatisches Targeting) einige Änderungen am standardmäßigen Bedienfeld **[!UICONTROL Analytics for Target]** erforderlich, um [!DNL Auto-Target] Aktivitäten korrekt zu interpretieren.
 
 Dieses Tutorial führt Sie durch die empfohlenen Änderungen zur Analyse von [!UICONTROL Aktivitäten mit automatischem Targeting] in [!DNL Analysis Workspace], die auf den folgenden Schlüsselkonzepten basieren:
 
@@ -80,7 +80,7 @@ Um einen Bericht von A4T für [!UICONTROL Automatisches Targeting] zu erstellen,
 >
 >Um Ihr Bedienfeld [!UICONTROL Analytics for Target] für [!UICONTROL automatische Targeting]-Aktivitäten einzurichten, wählen Sie ein Kontrollerlebnis, [!UICONTROL Besuche] als Normalisierungsmetrik und dieselbe Zielmetrik aus, die bei der Erstellung der [!DNL Target]-Aktivität für die Optimierung ausgewählt wurde.
 
-## Verwenden des [!UICONTROL Steuerelements im Vergleich zuZielgruppendimension ] zum Vergleichen des ML-Modells des [!DNL Target]-Ensembles mit dem Steuerelement
+## Verwenden des [!UICONTROL Steuerelements im Vergleich zuZielgruppendimension &#x200B;] zum Vergleichen des ML-Modells des [!DNL Target]-Ensembles mit dem Steuerelement
 
 Das standardmäßige A4T-Bedienfeld wurde für die klassischen (manuellen) [!UICONTROL A/B-Test]- oder [!UICONTROL automatischen Zuordnungs]-Aktivitäten entwickelt, bei denen das Ziel darin besteht, die Leistung einzelner Erlebnisse mit der Kontrollerlebnis zu vergleichen. In [!UICONTROL Aktivitäten mit automatischem Targeting] sollte der erste Reihenfolgenvergleich jedoch zwischen der *Kontrollstrategie* und der *Zielstrategie* erfolgen. Mit anderen Worten, die Bestimmung der Steigerung der Gesamtleistung des ML-Modells des [!UICONTROL Ensembles mit automatischem Targeting] im Vergleich zur Kontrollstrategie.
 
